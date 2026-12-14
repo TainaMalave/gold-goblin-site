@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WoW Token price · Gold Goblin</title>
+  <meta name="description" content="The live WoW Token price for US, EU, KR and TW, where it sits in its 3-day range, and the hours it sold for the most gold.">
+  <meta name="theme-color" content="#0a0b10">
+  <meta property="og:title" content="WoW Token price · Gold Goblin">
+  <meta property="og:description" content="Live WoW Token price, and the hours it paid the most gold. US, EU, KR and TW.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tainamalave.github.io/gold-goblin-site/assets/icon-512.png">
+  <link rel="icon" href="assets/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Nunito:wght@400;600;700;800;900&amp;display=swap">
+  <link rel="stylesheet" href="assets/styles.css?v=2">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Shared drawings, the same as on the main page. -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gold-grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe58a"/>
+        <stop offset="1" stop-color="#eaa200"/>
+      </linearGradient>
+      <clipPath id="peek-clip" clipPathUnits="userSpaceOnUse">
+        <rect x="-20" y="-20" width="240" height="144"/>
+      </clipPath>
+
+      <g id="gob-head" stroke="#1d1408" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M42 152C34 98 50 52 78 32C86 20 96 12 112 8C106 18 108 24 114 28C146 42 166 96 158 152C134 166 66 166 42 152Z" fill="#4b3527"/>
+        <path d="M122 30l14 18M121 40l9-6M127 48l9-6" fill="none" stroke="#24180e" stroke-width="3"/>
+        <ellipse cx="100" cy="106" rx="50" ry="54" fill="#21160d" stroke="none"/>
+        <path d="M66 98C42 88 22 72 4 56C14 86 34 114 68 130Z" fill="#8db83b"/>
+        <path d="M58 104C44 96 30 86 18 74C28 94 42 110 62 120Z" fill="#6a9128" stroke="none"/>
+        <path d="M134 98C158 88 178 72 196 56C186 86 166 114 132 130Z" fill="#8db83b"/>
+        <path d="M142 104C156 96 170 86 182 74C172 94 158 110 138 120Z" fill="#6a9128" stroke="none"/>
+        <circle cx="43" cy="123" r="7" fill="none" stroke="#f8b700" stroke-width="3.5"/>
+        <path d="M60 102C58 72 78 56 100 56C122 56 142 72 140 102C140 130 124 152 100 158C76 152 60 130 60 102Z" fill="#8db83b"/>
+        <path d="M64 116C70 140 84 152 100 156C116 152 130 140 136 116C128 136 114 146 100 148C86 146 72 136 64 116Z" fill="#6a9128" stroke="none" opacity="0.7"/>
+        <path d="M50 112C46 66 72 40 100 40C128 40 154 66 150 112C142 86 124 70 100 70C76 70 58 86 50 112Z" fill="#5a4030"/>
+      </g>
+
+      <g id="brows-sly" fill="none" stroke="#1d1408" stroke-width="6" stroke-linecap="round">
+        <path d="M68 80L95 89M132 80L105 89"/>
+      </g>
+      <g id="brows-up" fill="none" stroke="#1d1408" stroke-width="5" stroke-linecap="round">
+        <path d="M70 79Q82 71 95 78M105 78Q118 71 130 79"/>
+      </g>
+
+      <g id="eyes-sly" stroke="#1d1408" stroke-width="3" stroke-linejoin="round">
+        <path d="M70 89C80 85 92 90 96 98C88 104 74 101 70 89Z" fill="#ffd84a"/>
+        <path d="M130 89C120 85 108 90 104 98C112 104 126 101 130 89Z" fill="#ffd84a"/>
+        <circle cx="89" cy="96" r="4.5" fill="#1d1408" stroke="none"/>
+        <circle cx="119" cy="96" r="4.5" fill="#1d1408" stroke="none"/>
+      </g>
+      <g id="eyes-wide" stroke="#1d1408" stroke-width="3">
+        <ellipse cx="84" cy="95" rx="11" ry="12" fill="#ffd84a"/>
+        <ellipse cx="116" cy="95" rx="11" ry="12" fill="#ffd84a"/>
+        <circle cx="87" cy="92" r="5" fill="#1d1408" stroke="none"/>
+        <circle cx="119" cy="92" r="5" fill="#1d1408" stroke="none"/>
+        <circle cx="89" cy="90" r="1.7" fill="#fff" stroke="none"/>
+        <circle cx="121" cy="90" r="1.7" fill="#fff" stroke="none"/>
+      </g>
+
+      <g id="mouth-grin" stroke="#1d1408" stroke-width="3.5" stroke-linejoin="round">
+        <path d="M72 122C84 146 116 146 128 122C114 130 86 130 72 122Z" fill="#3b1a0e"/>
+        <path d="M80 126L85 134L89 128ZM111 128L115 134L120 126ZM93 140L97 133L101 140Z" fill="#fff4d6" stroke="none"/>
+      </g>
+      <g id="mouth-open" stroke="#1d1408" stroke-width="3.5" stroke-linejoin="round">
+        <path d="M80 126C80 152 120 152 120 126C108 132 92 132 80 126Z" fill="#3b1a0e"/>
+        <path d="M89 143C95 138 105 138 111 143C105 149 95 149 89 143Z" fill="#e0574f" stroke="none"/>
+        <path d="M84 128L88 135L92 130ZM108 130L112 135L116 128Z" fill="#fff4d6" stroke="none"/>
+      </g>
+      <g id="gob-nose" stroke="#1d1408" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M97 90C95 104 90 114 92 122C95 130 108 130 110 122C111 114 106 102 104 90Z" fill="#7fa835" stroke-width="3.5"/>
+        <path d="M98 124q3.5 2.5 7 0" fill="none" stroke-width="2.5"/>
+      </g>
+
+      <g id="gob-body" stroke="#1d1408" stroke-width="4" stroke-linejoin="round">
+        <path d="M58 148C32 166 20 214 18 260L182 260C180 214 168 166 142 148C124 160 76 160 58 148Z" fill="#4b3527"/>
+        <path d="M100 164V260M72 172C64 200 62 232 64 260M128 172C136 200 138 232 136 260" fill="none" stroke="#33231a" stroke-width="3.5"/>
+      </g>
+
+      <g id="gob-hand" stroke="#1d1408" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-14 4C-16 -8 -6 -14 4 -12C14 -10 18 0 14 8C10 16 -10 16 -14 4Z" fill="#8db83b" stroke-width="3.5"/>
+        <path d="M-6 -3L1 5M2 -7L9 1" fill="none" stroke="#5d8424" stroke-width="2.5"/>
+      </g>
+
+      <g id="coin">
+        <circle r="16" fill="url(#gold-grad)" stroke="#7a4f00" stroke-width="3"/>
+        <circle r="10.5" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+        <path d="M0 -6L1.8 -1.8L6 0L1.8 1.8L0 6L-1.8 1.8L-6 0L-1.8 -1.8Z" fill="#fff6c8"/>
+      </g>
+      <g id="coin-flat" stroke="#1d1408" stroke-width="3" stroke-linejoin="round">
+        <path d="M-18 0v7a18 7 0 0 0 36 0v-7" fill="#c98a00"/>
+        <ellipse rx="18" ry="7" fill="url(#gold-grad)"/>
+        <ellipse rx="10" ry="3.4" fill="none" stroke="#c98a00" stroke-width="2"/>
+      </g>
+      <path id="sparkle" d="M0 -10C1 -3 3 -1 10 0C3 1 1 3 0 10C-1 3 -3 1 -10 0C-3 -1 -1 -3 0 -10Z" fill="#ffe17a"/>
+
+      <g id="spyglass" stroke="#1d1408" stroke-width="3.5" stroke-linejoin="round">
+        <rect x="0" y="-9" width="34" height="18" rx="3" fill="#6b4a2e"/>
+        <rect x="30" y="-12" width="28" height="24" rx="3" fill="url(#gold-grad)"/>
+        <rect x="55" y="-15" width="11" height="30" rx="3" fill="#6b4a2e"/>
+        <ellipse cx="67" cy="0" rx="3.5" ry="12" fill="#9ad7ff"/>
+      </g>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/icon-256.png" alt="" width="28" height="28">
+        Gold Goblin
+      </a>
+      <div class="nav-links">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#commands">Commands</a>
+        <a href="price.html" aria-current="page">Token price</a>
+        <a class="btn btn-primary btn-small" href="https://discord.com/oauth2/authorize?client_id=1545483178246930565&amp;scope=bot+applications.commands&amp;permissions=19456">Add to Discord</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero price-hero">
+      <div class="container hero-grid">
+        <div class="price-now">
+          <span class="eyebrow"><span class="dot"></span>Live WoW Token price · updated about every 20 minutes</span>
+
+          <div class="toggle-group price-regions" role="group" aria-label="Region">
+            <button class="toggle" type="button" data-region="us" aria-pressed="true">US</button>
+            <button class="toggle" type="button" data-region="eu" aria-pressed="false">EU</button>
+            <button class="toggle" type="button" data-region="kr" aria-pressed="false">KR</button>
+            <button class="toggle" type="button" data-region="tw" aria-pressed="false">TW</button>
+          </div>
+
+          <p class="price-label" id="price-label">1 WoW Token (US) sells for</p>
+          <h1 class="price-big"><span class="squiggle"><span class="gradient-text" id="price-value">———</span></span> gold</h1>
+
+          <div class="price-meta">
+            <span class="change-chip" id="price-change" hidden></span>
+            <span class="price-updated" id="price-updated" role="status">Loading prices…</span>
+          </div>
+          <noscript><p class="price-updated">Turn on JavaScript to see the live price.</p></noscript>
+
+          <div class="panel range-card">
+            <div class="panel-head">
+              <h2>Where it's sitting</h2>
+              <span>Last 3 days</span>
+            </div>
+            <div class="range-bar" id="range-bar" hidden>
+              <div class="range-flag" id="range-flag"></div>
+              <svg class="range-coin" id="range-coin" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false"><use href="#coin"/></svg>
+            </div>
+            <p class="range-empty" id="range-empty">The goblin needs a few hours of prices to compare.</p>
+            <div class="range-ends">
+              <div>
+                <div class="range-kicker range-kicker-low">3-day low</div>
+                <div class="range-price" id="range-low">—</div>
+                <div class="range-when" id="range-low-when"></div>
+              </div>
+              <div class="range-end-high">
+                <div class="range-kicker range-kicker-high">3-day high</div>
+                <div class="range-price" id="range-high">—</div>
+                <div class="range-when" id="range-high-when"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="verdict" aria-labelledby="verdict-title">
+          <span class="kicker">The goblin's verdict</span>
+          <div class="verdict-art">
+            <svg viewBox="0 0 280 260" aria-hidden="true" focusable="false">
+              <g transform="translate(40 0)">
+                <use href="#gob-body"/>
+                <use href="#gob-head"/>
+                <use id="verdict-brows" href="#brows-sly"/>
+                <use class="blink" id="verdict-eyes" href="#eyes-sly"/>
+                <use id="verdict-mouth" href="#mouth-grin"/>
+                <use href="#gob-nose"/>
+              </g>
+              <use href="#spyglass" transform="translate(147 96) rotate(-12)"/>
+              <path d="M201 216C205 182 203 152 197 122" fill="none" stroke="#1d1408" stroke-width="27" stroke-linecap="round"/>
+              <path d="M201 216C205 182 203 152 197 122" fill="none" stroke="#5a4030" stroke-width="19" stroke-linecap="round"/>
+              <use href="#gob-hand" transform="translate(197 108) rotate(-10) scale(1.1)"/>
+              <use class="twinkle" href="#sparkle" transform="translate(234 22) scale(0.8)"/>
+            </svg>
+          </div>
+          <h2 class="verdict-title" id="verdict-title">Still watching</h2>
+          <p class="verdict-bubble" id="verdict-bubble" aria-live="polite">Gimme a moment, I'm counting the shinies.</p>
+          <div class="verdict-scale" aria-hidden="true">
+            <span data-verdict="hold">Hold</span>
+            <span data-verdict="okay">Okay</span>
+            <span data-verdict="sell">Sell now</span>
+          </div>
+          <p class="verdict-fine">Sell now means the top quarter of the 3-day range. Hold means the bottom 40%. Just a goblin's opinion, not financial advice.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-alt" id="history">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Hour by hour</span>
+          <h2>When did the token pay the most?</h2>
+          <p>Every square is one hour. Green is a big payout, pink is a small one. Hover or tap a square to see its price.</p>
+        </div>
+
+        <div class="heat-toolbar">
+          <div class="toggle-group" role="group" aria-label="Time window">
+            <button class="toggle" type="button" data-hours="24" aria-pressed="false">24 hours</button>
+            <button class="toggle" type="button" data-hours="72" aria-pressed="true">3 days</button>
+            <button class="toggle" type="button" data-hours="168" aria-pressed="false">7 days</button>
+            <button class="toggle" type="button" data-hours="720" aria-pressed="false">30 days</button>
+          </div>
+          <div class="heat-legend" aria-hidden="true">
+            <span>Low</span>
+            <i class="heat-0"></i><i class="heat-1"></i><i class="heat-2"></i><i class="heat-3"></i><i class="heat-4"></i>
+            <span>High</span>
+          </div>
+        </div>
+
+        <div class="panel heat-card">
+          <div class="heat-scroll">
+            <div class="heat-inner" id="heat-grid" role="img" aria-label="Loading hourly prices">
+              <p class="heat-empty">Loading prices…</p>
+            </div>
+          </div>
+          <div class="heat-tip" id="heat-tip" hidden></div>
+        </div>
+        <p class="heat-note">Times are in your time zone.</p>
+
+        <div class="extremes">
+          <div class="panel extreme-card extreme-best">
+            <div class="extreme-head">
+              <span class="extreme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+              <h3>Best payouts</h3>
+            </div>
+            <ol class="extreme-list" id="best-list"></ol>
+          </div>
+          <div class="panel extreme-card extreme-low">
+            <div class="extreme-head">
+              <span class="extreme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l6 6 4-4 8 8"/><path d="M14 17h7v-7"/></svg></span>
+              <h3>Lowest payouts</h3>
+            </div>
+            <ol class="extreme-list" id="low-list"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta reveal">
+          <svg class="peeker cta-peeker" viewBox="0 0 200 124" aria-hidden="true" focusable="false">
+            <g clip-path="url(#peek-clip)">
+              <g class="peek-head">
+                <use href="#gob-head"/>
+                <use href="#brows-sly"/>
+                <use class="blink" href="#eyes-sly"/>
+                <use href="#gob-nose"/>
+              </g>
+            </g>
+            <use href="#gob-hand" transform="translate(48 124) rotate(-10) scale(1.25)"/>
+            <use href="#gob-hand" transform="translate(152 124) scale(-1.25 1.25) rotate(-10)"/>
+          </svg>
+          <h2>Don't watch the price. Let the goblin.</h2>
+          <p>Set <code>/myalert add</code> to "rises to or above" your price, and Gold Goblin DMs you the moment it's worth selling.</p>
+          <a class="btn btn-primary btn-large" href="https://discord.com/oauth2/authorize?client_id=1545483178246930565&amp;scope=bot+applications.commands&amp;permissions=19456">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Add to Discord
+          </a>
+          <p class="fine">Free. Checks the price every 5 minutes.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a class="brand" href="index.html">
+          <img src="assets/icon-256.png" alt="" width="28" height="28">
+          Gold Goblin
+        </a>
+        <div class="footer-links">
+          <a href="price.html">Token price</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+      <p class="disclaimer">Gold Goblin is a fan project and is not affiliated with or endorsed by Blizzard Entertainment or Discord. World of Warcraft and WoW Token are trademarks of Blizzard Entertainment, Inc. Prices come from Blizzard's API.</p>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+  <script src="assets/price.js" defer></script>
+</body>
+</html>
