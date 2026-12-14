@@ -26,7 +26,7 @@
 
   var lootCount = loot.querySelector('strong');
   var quips = [
-    'Psst… wanna know when the token\'s cheap?',
+    'Psst… wanna know when the token\'s at its peak?',
     'Shinies! Gimme!',
     'Me watching the price. Always watching.',
     'Poke me again. I dare you.',
